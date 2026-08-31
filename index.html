@@ -3,11 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rock Paper scissor Game</title>
+    <title>Rock Paper Scissor Game</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <h1>Rock Paper Scissor</h1>
+
+    <div class="game-controls">
+        <div class="mode-selection">
+            <label>Game Mode:</label>
+            <input type="radio" id="mode-best-of-3" name="gameMode" value="best-of-3" checked>
+            <label for="mode-best-of-3">Best of 3</label>
+            <input type="radio" id="mode-best-of-5" name="gameMode" value="best-of-5">
+            <label for="mode-best-of-5">Best of 5</label>
+            <input type="radio" id="mode-endless" name="gameMode" value="endless">
+            <label for="mode-endless">Endless</label>
+        </div>
+        <div class="action-buttons">
+            <button id="new-match-btn">New Match</button>
+            <button id="reset-game-btn">Reset All Scores</button>
+        </div>
+    </div>
 
     <div class="choices">
         <div class="choice" id="rock">
@@ -17,7 +33,7 @@
             <img src="./images/paper.jpg" alt="Paper">
         </div>
         <div class="choice" id="scissors">
-            <img src="./images/scissor.webp" alt="Scssiors">
+            <img src="./images/scissor.webp" alt="Scissors">
         </div>
     </div>
 
@@ -32,8 +48,15 @@
         </div>
     </div>
 
-    <div class="msg-cointainer">
+    <div class="msg-container">
         <p id="msg">Start your Move</p>
+    </div>
+
+    <div class="round-history-container">
+        <h2>Round History</h2>
+        <ul id="round-history">
+            <!-- Round history items will be added here by JavaScript -->
+        </ul>
     </div>
 
     <script src="script.js"></script>
